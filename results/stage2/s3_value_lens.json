@@ -1,0 +1,92 @@
+{
+  "analysis": "value lens across depth",
+  "evidence": "descriptive in value units; the causal test is playing on the lens",
+  "n_boards": 1024,
+  "lens": "the network's own ln_f, mean pool and value head applied to the residual stream at that depth, with every later block made the identity",
+  "records": [
+    {
+      "depth": 0,
+      "layer": -1,
+      "label": "embedding",
+      "n_boards": 1024,
+      "mean_lens_value": 336.76446533203125,
+      "mean_final_value": 404.85736083984375,
+      "mean_abs_error_vs_final": 73.1202621459961,
+      "r2_vs_final": -3.130320778178856,
+      "pearson_vs_final": -0.19282215673910655,
+      "spearman_vs_final": -0.20652871203026332,
+      "decision_agreement": 0.2900390625,
+      "fitted_probe_r2": NaN
+    },
+    {
+      "depth": 1,
+      "layer": 0,
+      "label": "after block 0",
+      "n_boards": 1024,
+      "mean_lens_value": 332.05145263671875,
+      "mean_final_value": 404.85736083984375,
+      "mean_abs_error_vs_final": 75.82240295410156,
+      "r2_vs_final": -3.3011246342434113,
+      "pearson_vs_final": 0.5067128025315724,
+      "spearman_vs_final": 0.5703281326573125,
+      "decision_agreement": 0.4501953125,
+      "fitted_probe_r2": 0.8922855108432467
+    },
+    {
+      "depth": 2,
+      "layer": 1,
+      "label": "after block 1",
+      "n_boards": 1024,
+      "mean_lens_value": 204.81277465820312,
+      "mean_final_value": 404.85736083984375,
+      "mean_abs_error_vs_final": 200.04461669921875,
+      "r2_vs_final": -25.82472541247406,
+      "pearson_vs_final": 0.9110560681748288,
+      "spearman_vs_final": 0.7805920187474966,
+      "decision_agreement": 0.5849609375,
+      "fitted_probe_r2": 0.9944352149576569
+    },
+    {
+      "depth": 3,
+      "layer": 2,
+      "label": "after block 2",
+      "n_boards": 1024,
+      "mean_lens_value": 254.80221557617188,
+      "mean_final_value": 404.85736083984375,
+      "mean_abs_error_vs_final": 150.05517578125,
+      "r2_vs_final": -14.226137958392401,
+      "pearson_vs_final": 0.943581931712023,
+      "spearman_vs_final": 0.9434645144258099,
+      "decision_agreement": 0.599609375,
+      "fitted_probe_r2": 0.9981599127558956
+    },
+    {
+      "depth": 4,
+      "layer": 3,
+      "label": "after block 3",
+      "n_boards": 1024,
+      "mean_lens_value": 404.85736083984375,
+      "mean_final_value": 404.85736083984375,
+      "mean_abs_error_vs_final": 0.0,
+      "r2_vs_final": 1.0,
+      "pearson_vs_final": 1.0,
+      "spearman_vs_final": 1.0,
+      "decision_agreement": 1.0,
+      "fitted_probe_r2": 0.9989389495389848
+    }
+  ],
+  "final_row_control": {
+    "expectation": "the deepest lens equals the unmodified network by construction",
+    "max_abs_difference": 0.0
+  },
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "stage 1 winner: highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)"
+  },
+  "quick": false
+}

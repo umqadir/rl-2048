@@ -1,0 +1,188 @@
+{
+  "checkpoints": "ppo_seed{0,1,2}/ckpt_<env_steps>.pt",
+  "n_envs": 256,
+  "burn_in_moves": 400,
+  "rollout_len": 64,
+  "rows": [
+    {
+      "seed": 0,
+      "env_steps": 425984,
+      "trunk_grad_norm": {
+        "policy": 0.0066876788623631,
+        "value": 0.5512070655822754,
+        "entropy": 0.0016153283650055528
+      },
+      "value_to_policy_ratio": 82.42128202123415,
+      "policy_value_cosine": -0.46542927622795105,
+      "explained_variance": 0.6684551239013672,
+      "return_mean": 4.835083961486816,
+      "return_std": 1.835172176361084,
+      "value_mse": 1.119587779045105
+    },
+    {
+      "seed": 0,
+      "env_steps": 1605632,
+      "trunk_grad_norm": {
+        "policy": 0.02402779459953308,
+        "value": 3.676835298538208,
+        "entropy": 0.005117340013384819
+      },
+      "value_to_policy_ratio": 153.0242521138273,
+      "policy_value_cosine": -0.11281441152095795,
+      "explained_variance": 0.7905353307723999,
+      "return_mean": 12.732075691223145,
+      "return_std": 4.226789951324463,
+      "value_mse": 3.743055582046509
+    },
+    {
+      "seed": 0,
+      "env_steps": 5013504,
+      "trunk_grad_norm": {
+        "policy": 0.07535836100578308,
+        "value": 3.8816282749176025,
+        "entropy": 0.006831738166511059
+      },
+      "value_to_policy_ratio": 51.50892645634533,
+      "policy_value_cosine": -0.4662594199180603,
+      "explained_variance": 0.7920685410499573,
+      "return_mean": 13.079516410827637,
+      "return_std": 4.329697608947754,
+      "value_mse": 3.917191982269287
+    },
+    {
+      "seed": 0,
+      "env_steps": 50003968,
+      "trunk_grad_norm": {
+        "policy": 0.039872679859399796,
+        "value": 1.2949336767196655,
+        "entropy": 0.006255704909563065
+      },
+      "value_to_policy_ratio": 32.47671541732079,
+      "policy_value_cosine": 0.01980883628129959,
+      "explained_variance": 0.8014394640922546,
+      "return_mean": 14.24951171875,
+      "return_std": 4.560254096984863,
+      "value_mse": 4.131786346435547
+    },
+    {
+      "seed": 1,
+      "env_steps": 425984,
+      "trunk_grad_norm": {
+        "policy": 0.003822541795670986,
+        "value": 0.4493693709373474,
+        "entropy": 0.00105915532913059
+      },
+      "value_to_policy_ratio": 117.5577390536989,
+      "policy_value_cosine": -0.11549903452396393,
+      "explained_variance": 0.6795583963394165,
+      "return_mean": 4.8707685470581055,
+      "return_std": 1.909933090209961,
+      "value_mse": 1.1688623428344727
+    },
+    {
+      "seed": 1,
+      "env_steps": 1605632,
+      "trunk_grad_norm": {
+        "policy": 0.1035744696855545,
+        "value": 2.3800852298736572,
+        "entropy": 0.004902763292193413
+      },
+      "value_to_policy_ratio": 22.979458520033408,
+      "policy_value_cosine": -0.2322334200143814,
+      "explained_variance": 0.796857476234436,
+      "return_mean": 9.883475303649902,
+      "return_std": 3.6941168308258057,
+      "value_mse": 2.7722699642181396
+    },
+    {
+      "seed": 1,
+      "env_steps": 5013504,
+      "trunk_grad_norm": {
+        "policy": 0.04796820133924484,
+        "value": 2.1911466121673584,
+        "entropy": 0.004015253856778145
+      },
+      "value_to_policy_ratio": 45.67914891515199,
+      "policy_value_cosine": -0.037385281175374985,
+      "explained_variance": 0.8076480627059937,
+      "return_mean": 13.648099899291992,
+      "return_std": 4.570271015167236,
+      "value_mse": 4.020034313201904
+    },
+    {
+      "seed": 1,
+      "env_steps": 50003968,
+      "trunk_grad_norm": {
+        "policy": 0.19363822042942047,
+        "value": 1.1666131019592285,
+        "entropy": 0.00474990950897336
+      },
+      "value_to_policy_ratio": 6.0247047270528356,
+      "policy_value_cosine": 0.037250492721796036,
+      "explained_variance": 0.8224709630012512,
+      "return_mean": 15.799281120300293,
+      "return_std": 4.691536903381348,
+      "value_mse": 3.914548635482788
+    },
+    {
+      "seed": 2,
+      "env_steps": 425984,
+      "trunk_grad_norm": {
+        "policy": 0.008316438645124435,
+        "value": 0.6994308233261108,
+        "entropy": 0.0003165869857184589
+      },
+      "value_to_policy_ratio": 84.10220446178083,
+      "policy_value_cosine": -0.38650888204574585,
+      "explained_variance": 0.7316118478775024,
+      "return_mean": 4.951326370239258,
+      "return_std": 2.0153584480285645,
+      "value_mse": 1.0942989587783813
+    },
+    {
+      "seed": 2,
+      "env_steps": 1605632,
+      "trunk_grad_norm": {
+        "policy": 0.05372060090303421,
+        "value": 4.444600582122803,
+        "entropy": 0.007108824327588081
+      },
+      "value_to_policy_ratio": 82.73549639076666,
+      "policy_value_cosine": 0.048203326761722565,
+      "explained_variance": 0.7850726842880249,
+      "return_mean": 11.621219635009766,
+      "return_std": 4.314786911010742,
+      "value_mse": 4.002528667449951
+    },
+    {
+      "seed": 2,
+      "env_steps": 5013504,
+      "trunk_grad_norm": {
+        "policy": 0.060289718210697174,
+        "value": 2.919560432434082,
+        "entropy": 0.006435503251850605
+      },
+      "value_to_policy_ratio": 48.42551133231314,
+      "policy_value_cosine": -0.18369567394256592,
+      "explained_variance": 0.8293060660362244,
+      "return_mean": 13.831751823425293,
+      "return_std": 4.785874843597412,
+      "value_mse": 3.9114291667938232
+    },
+    {
+      "seed": 2,
+      "env_steps": 50003968,
+      "trunk_grad_norm": {
+        "policy": 0.06696529686450958,
+        "value": 3.255507469177246,
+        "entropy": 0.005155227612704039
+      },
+      "value_to_policy_ratio": 48.6148441298497,
+      "policy_value_cosine": 0.25585222244262695,
+      "explained_variance": 0.8263676166534424,
+      "return_mean": 15.311388969421387,
+      "return_std": 5.227119445800781,
+      "value_mse": 4.747401714324951
+    }
+  ]
+}

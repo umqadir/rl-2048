@@ -1,0 +1,26 @@
+{
+  "env_steps": 50000000,
+  "games": 34279,
+  "wall_seconds": 4056.0748528330587,
+  "best_training_score": 133096,
+  "mean_score_recent_completed_games": 38604.58,
+  "run": "ntuple_4x6_seed2",
+  "pattern_set": "4x6",
+  "seed": 2,
+  "alpha": 0.1,
+  "n_features": 32,
+  "n_weights": 67108864,
+  "occupancy": {
+    "per_pattern": [
+      1055322,
+      929084,
+      1193293,
+      1084513
+    ],
+    "touched": 4262212,
+    "total": 67108864,
+    "fraction": 0.0635119080543518
+  },
+  "weights": "ntuple_4x6_seed2.npz",
+  "started_unix": 1785081883.09308
+}

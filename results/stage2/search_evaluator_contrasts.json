@@ -1,0 +1,80 @@
+{
+  "note": "two-sample percentile bootstrap on the difference of mean scores, the same estimator, resample count and seed as the stage-1 harness; evaluation seeds 3000-3999",
+  "depth_one_reproduces_stage_one_greedy": {
+    "n_games": 1000,
+    "games_with_identical_score": 1000,
+    "fraction_identical": 1.0,
+    "games_with_identical_max_tile": 1000,
+    "mean_depth1_search": 38405.932,
+    "mean_stage1_greedy": 38405.932,
+    "mean_difference": 0.0
+  },
+  "matched_depth": {
+    "1": {
+      "difference": 30364.364,
+      "difference_ci95": [
+        29290.507199999996,
+        31449.9772
+      ],
+      "excludes_zero": true,
+      "n_a": 1000,
+      "n_b": 1000,
+      "n_common_seeds": 1000,
+      "mean_a": 38405.932,
+      "mean_b": 8041.568,
+      "paired_supplementary": {
+        "difference_ci95": [
+          29270.6304,
+          31420.8321
+        ],
+        "excludes_zero": true,
+        "score_correlation": -0.006763504570812916
+      }
+    }
+  },
+  "search_gain_learned": {},
+  "search_gain_handcrafted": {
+    "2": {
+      "difference": 21817.208000000002,
+      "difference_ci95": [
+        20888.1791,
+        22725.1394
+      ],
+      "excludes_zero": true,
+      "n_a": 1000,
+      "n_b": 1000,
+      "n_common_seeds": 1000,
+      "mean_a": 29858.776,
+      "mean_b": 8041.568,
+      "paired_supplementary": {
+        "difference_ci95": [
+          20872.7879,
+          22757.065000000002
+        ],
+        "excludes_zero": true,
+        "score_correlation": -0.07910873796544934
+      }
+    },
+    "3": {
+      "difference": 29021.708,
+      "difference_ci95": [
+        27962.071100000005,
+        30100.153800000004
+      ],
+      "excludes_zero": true,
+      "n_a": 1000,
+      "n_b": 1000,
+      "n_common_seeds": 1000,
+      "mean_a": 37063.276,
+      "mean_b": 8041.568,
+      "paired_supplementary": {
+        "difference_ci95": [
+          27967.1837,
+          30082.0904
+        ],
+        "excludes_zero": true,
+        "score_correlation": 0.03331666606981037
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "note": "post-registration stage 2, additive to the frozen stage-1 comparison; evaluated on fresh spawn seeds 3000-3999, never the registered 0-999; budget-limited at 8,000,000 environment steps per run, 16 percent of the stage-1 budget, applied identically to every arm",
+  "what_this_is": "training-log score of the stage-2 control against the stage-1 TD runs over the first 8,000,000 env steps; a check that the control is the registered recipe stopped early, not an evaluation number",
+  "budget_env_steps": 8000000,
+  "sources": {
+    "stage2": [
+      "results/stage2/train_logs/td_control_seed10.jsonl",
+      "results/stage2/train_logs/td_control_seed11.jsonl"
+    ],
+    "stage1": [
+      "results/train_logs/td_seed0.jsonl",
+      "results/train_logs/td_seed1.jsonl",
+      "results/train_logs/td_seed2.jsonl"
+    ]
+  },
+  "at_budget": {
+    "stage2_control": {
+      "td_control_seed10": {
+        "env_steps": 8000000,
+        "train_score": 20279.1,
+        "epsilon": 0.0
+      },
+      "td_control_seed11": {
+        "env_steps": 8000000,
+        "train_score": 21393.06,
+        "epsilon": 0.0
+      }
+    },
+    "stage1_td": {
+      "td_seed0": {
+        "env_steps": 7927808,
+        "train_score": 10448.94,
+        "epsilon": 0.068290816
+      },
+      "td_seed1": {
+        "env_steps": 7929856,
+        "train_score": 10764.2,
+        "epsilon": 0.068282624
+      },
+      "td_seed2": {
+        "env_steps": 7960064,
+        "train_score": 11542.8,
+        "epsilon": 0.068161792
+      }
+    }
+  }
+}

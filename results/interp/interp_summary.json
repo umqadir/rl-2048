@@ -1,0 +1,117 @@
+{
+  "quick": false,
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)",
+    "n_checkpoints": 19
+  },
+  "wall_seconds": 4917.102354625007,
+  "sizes": {
+    "suite_size": 512,
+    "suite_games": 64,
+    "patch_boards": 128,
+    "probe_boards": 1024,
+    "pairs": 128,
+    "ablation_games": 200,
+    "top_k": 3,
+    "alpha_scale": 1.0
+  },
+  "h1": {
+    "metric": "decision_agreement_tie_tolerant",
+    "identity_check": [
+      1.0
+    ],
+    "worst_element": "rotate_180",
+    "worst_element_value": 0.537109375,
+    "mean_over_non_identity": 0.6314174107142857,
+    "n_checkpoints": 19,
+    "control_passed": true,
+    "control_expectation": "flat across layers and a recovered fraction of exactly 1.0 at every layer"
+  },
+  "h2": {
+    "n_probes": 24,
+    "n_validated": 12,
+    "n_negative": 12,
+    "features": [
+      "empty_count",
+      "max_tile_position",
+      "merge_axis_vertical",
+      "merge_axis_horizontal",
+      "row_monotonicity",
+      "col_monotonicity"
+    ]
+  },
+  "h3": {
+    "suites": [
+      {
+        "suite": "merge_up",
+        "axis": "vertical",
+        "role": "primary",
+        "mean_gap": 4.988469123840332,
+        "readout": "value"
+      },
+      {
+        "suite": "merge_left",
+        "axis": "horizontal",
+        "role": "primary",
+        "mean_gap": 5.305585861206055,
+        "readout": "value"
+      },
+      {
+        "suite": "max_tile_corner",
+        "axis": null,
+        "role": "secondary",
+        "mean_gap": 0.43607258796691895,
+        "readout": "value"
+      }
+    ],
+    "control_passed": true
+  },
+  "h4": {
+    "unablated_mean_score": 38804.8,
+    "n_games": 200,
+    "is_preregistered_seed_set": true,
+    "n_significant": 9,
+    "largest_drop": {
+      "heads": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "score_drop": 35988.3,
+      "score_drop_ci95": [
+        33617.1255,
+        38429.3105
+      ],
+      "significant": true
+    }
+  },
+  "figures": {
+    "h1_equivariance_over_training": "results/figures/h1_equivariance_over_training.png",
+    "h1_localization": "results/figures/h1_localization.png",
+    "h2_probe_accuracy": "results/figures/h2_probe_accuracy_by_layer.png",
+    "h3_localization": "results/figures/h3_localization.png",
+    "h4_head_ablation": "results/figures/h4_head_ablation.png"
+  },
+  "outputs": {
+    "h1_equivariance": "results/interp/h1_equivariance.json",
+    "h2_probes": "results/interp/h2_probes.json",
+    "h3_matched_pairs": "results/interp/h3_matched_pairs.json",
+    "h4_head_ablation": "results/interp/h4_head_ablation.json",
+    "interp_summary": "results/interp/interp_summary.json"
+  }
+}

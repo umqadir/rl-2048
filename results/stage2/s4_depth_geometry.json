@@ -1,0 +1,126 @@
+{
+  "analysis": "how a per-cell perturbation at each depth reaches the readout",
+  "evidence": "descriptive geometry of the trained network, no claim about content",
+  "by_layer": [
+    {
+      "layer": 0,
+      "n_boards": 128,
+      "locality": {
+        "mean": 0.5605094116181135,
+        "ci95": [
+          0.5565803598146886,
+          0.5645374549669213
+        ]
+      },
+      "readout_gain": {
+        "mean": 0.047512173347058706,
+        "ci95": [
+          0.04576279765024083,
+          0.04922058361007657
+        ]
+      }
+    },
+    {
+      "layer": 1,
+      "n_boards": 128,
+      "locality": {
+        "mean": 0.861153173726052,
+        "ci95": [
+          0.8572198991547338,
+          0.8649210358737036
+        ]
+      },
+      "readout_gain": {
+        "mean": 0.038540746361832134,
+        "ci95": [
+          0.03687306156280101,
+          0.040261072989960664
+        ]
+      }
+    },
+    {
+      "layer": 2,
+      "n_boards": 128,
+      "locality": {
+        "mean": 0.8993486911058426,
+        "ci95": [
+          0.8953817317262291,
+          0.903147613897454
+        ]
+      },
+      "readout_gain": {
+        "mean": 0.03507292360882275,
+        "ci95": [
+          0.03359342784679029,
+          0.03660545899838326
+        ]
+      }
+    },
+    {
+      "layer": 3,
+      "n_boards": 128,
+      "locality": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "readout_gain": {
+        "mean": 0.028881167119834572,
+        "ci95": [
+          0.027567675196405617,
+          0.030250786553733634
+        ]
+      }
+    }
+  ],
+  "sublayer_writes": [
+    {
+      "layer": 0,
+      "attention_write_norm": 9.662988662719727,
+      "mlp_write_norm": 22.607463836669922,
+      "outgoing_residual_norm": 25.230480194091797,
+      "incoming_residual_norm": NaN,
+      "attention_write_share": 0.38298869416613407,
+      "mlp_write_share": 0.8960377948717716
+    },
+    {
+      "layer": 1,
+      "attention_write_norm": 29.029647827148438,
+      "mlp_write_norm": 63.43274688720703,
+      "outgoing_residual_norm": 85.38458251953125,
+      "incoming_residual_norm": 25.230480194091797,
+      "attention_write_share": 0.33998699730724885,
+      "mlp_write_share": 0.7429063305743416
+    },
+    {
+      "layer": 2,
+      "attention_write_norm": 31.679462432861328,
+      "mlp_write_norm": 6.544920921325684,
+      "outgoing_residual_norm": 109.19107055664062,
+      "incoming_residual_norm": 85.38458251953125,
+      "attention_write_share": 0.2901286915804004,
+      "mlp_write_share": 0.05994007465959078
+    },
+    {
+      "layer": 3,
+      "attention_write_norm": 52.25102615356445,
+      "mlp_write_norm": 13.664834976196289,
+      "outgoing_residual_norm": 141.140625,
+      "incoming_residual_norm": 109.19107055664062,
+      "attention_write_share": 0.37020543272756834,
+      "mlp_write_share": 0.09681716356432664
+    }
+  ],
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "stage 1 winner: highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)"
+  },
+  "quick": false
+}

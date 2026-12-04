@@ -1,0 +1,162 @@
+{
+  "source": "results/train_logs",
+  "rule": "logged record nearest each milestone, superseded records dropped",
+  "milestones": [
+    500000,
+    2000000,
+    10000000,
+    50000000
+  ],
+  "runs": {
+    "ppo_seed0": {
+      "milestones": [
+        {
+          "milestone": 500000,
+          "env_steps": 491520,
+          "entropy": 1.1285980492830276,
+          "approx_kl": 0.0029782655440916037,
+          "clip_frac": 0.008768717447916666,
+          "grad_norm": 1.0655956976115704,
+          "value_loss": 1.0357807725667953,
+          "mean_episode_length": 122.1,
+          "mean_score_recent_completed_games": 1130.92
+        },
+        {
+          "milestone": 2000000,
+          "env_steps": 1998848,
+          "entropy": 0.38825299094120663,
+          "approx_kl": 0.0027630407295191617,
+          "clip_frac": 0.024169921875,
+          "grad_norm": 3.2159723987181983,
+          "value_loss": 3.4909949402014413,
+          "mean_episode_length": 291.12,
+          "mean_score_recent_completed_games": 3670.1
+        },
+        {
+          "milestone": 10000000,
+          "env_steps": 9994240,
+          "entropy": 0.42031578967968625,
+          "approx_kl": 0.0028632116854439005,
+          "clip_frac": 0.023335774739583332,
+          "grad_norm": 2.576234499613444,
+          "value_loss": 3.3563813169797263,
+          "mean_episode_length": 281.21,
+          "mean_score_recent_completed_games": 3488.18
+        },
+        {
+          "milestone": 50000000,
+          "env_steps": 50003968,
+          "entropy": 0.4395625020066897,
+          "approx_kl": 0.002824257951552056,
+          "clip_frac": 0.030995686848958332,
+          "grad_norm": 1.9148148546616237,
+          "value_loss": 4.1611903210481005,
+          "mean_episode_length": 328.92,
+          "mean_score_recent_completed_games": 4332.1
+        }
+      ],
+      "first_update_grad_norm": 18.956125954786938,
+      "share_after_1M_grad_norm_above_max": 0.022058823529411766
+    },
+    "ppo_seed1": {
+      "milestones": [
+        {
+          "milestone": 500000,
+          "env_steps": 491520,
+          "entropy": 1.1025434583425522,
+          "approx_kl": 0.0032491116638387516,
+          "clip_frac": 0.007039388020833333,
+          "grad_norm": 0.5779340956360102,
+          "value_loss": 1.0357566649715106,
+          "mean_episode_length": 123.065,
+          "mean_score_recent_completed_games": 1154.46
+        },
+        {
+          "milestone": 2000000,
+          "env_steps": 1998848,
+          "entropy": 0.38395137960712117,
+          "approx_kl": 0.0033587321493039704,
+          "clip_frac": 0.038828531901041664,
+          "grad_norm": 2.995541994770368,
+          "value_loss": 3.377970506747564,
+          "mean_episode_length": 270.665,
+          "mean_score_recent_completed_games": 3340.24
+        },
+        {
+          "milestone": 10000000,
+          "env_steps": 9994240,
+          "entropy": 0.3492714936534564,
+          "approx_kl": 0.002894147763328192,
+          "clip_frac": 0.025980631510416668,
+          "grad_norm": 3.555187856157621,
+          "value_loss": 4.042249282201131,
+          "mean_episode_length": 299.315,
+          "mean_score_recent_completed_games": 3801.98
+        },
+        {
+          "milestone": 50000000,
+          "env_steps": 50003968,
+          "entropy": 0.41273384913802147,
+          "approx_kl": 0.003936202844457171,
+          "clip_frac": 0.03912353515625,
+          "grad_norm": 2.310158282518387,
+          "value_loss": 4.850999196370442,
+          "mean_episode_length": 337.49,
+          "mean_score_recent_completed_games": 4496.68
+        }
+      ],
+      "first_update_grad_norm": 18.37688474232952,
+      "share_after_1M_grad_norm_above_max": 0.02406417112299465
+    },
+    "ppo_seed2": {
+      "milestones": [
+        {
+          "milestone": 500000,
+          "env_steps": 491520,
+          "entropy": 1.220216045777003,
+          "approx_kl": 0.0026830633981565675,
+          "clip_frac": 0.016448974609375,
+          "grad_norm": 0.8976228175063928,
+          "value_loss": 1.028554491698742,
+          "mean_episode_length": 122.575,
+          "mean_score_recent_completed_games": 1155.44
+        },
+        {
+          "milestone": 2000000,
+          "env_steps": 1998848,
+          "entropy": 0.3990047040084998,
+          "approx_kl": 0.0019256306122817553,
+          "clip_frac": 0.01617431640625,
+          "grad_norm": 4.022118538618088,
+          "value_loss": 3.532794803380966,
+          "mean_episode_length": 286.105,
+          "mean_score_recent_completed_games": 3575.02
+        },
+        {
+          "milestone": 10000000,
+          "env_steps": 9994240,
+          "entropy": 0.3289067993561427,
+          "approx_kl": 0.0033958656303620196,
+          "clip_frac": 0.034311930338541664,
+          "grad_norm": 3.3965692867835364,
+          "value_loss": 4.425702005624771,
+          "mean_episode_length": 297.4,
+          "mean_score_recent_completed_games": 3811.84
+        },
+        {
+          "milestone": 50000000,
+          "env_steps": 50003968,
+          "entropy": 0.3190513402223587,
+          "approx_kl": 0.0036788178333158803,
+          "clip_frac": 0.04034423828125,
+          "grad_norm": 2.1533306290706,
+          "value_loss": 5.0051277081171675,
+          "mean_episode_length": 339.97,
+          "mean_score_recent_completed_games": 4551.74
+        }
+      ],
+      "first_update_grad_norm": 22.384000552197296,
+      "share_after_1M_grad_norm_above_max": 0.0106951871657754
+    }
+  }
+}

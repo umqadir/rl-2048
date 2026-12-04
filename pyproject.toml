@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl2048"
+version = "0.1.0"
+description = "From-scratch 2048 environment, expectimax baselines, and eval harness for a reinforcement-learning study."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0",
+    "numba>=0.60",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.0"]
+dev = ["pytest>=7.0", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["rl2048*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+# uv.lock reconstructs one environment: the one section 11 of METHODOLOGY.md names as the
+# environment the committed analysis was re-verified under. The dependency declaration
+# above keeps its lower bounds, which is what the package itself needs; these settings
+# bind the lock alone. The lock is resolved for Python 3.13 only because that is the
+# version the verification ran on, and numpy 2.3.4 does not build for 3.10.
+environments = ["python_full_version >= '3.13'"]
+constraint-dependencies = [
+    "numpy==2.3.4",
+    "torch==2.11.0",
+    "numba==0.64.0",
+    "matplotlib==3.10.7",
+]

@@ -1,0 +1,956 @@
+{
+  "hypothesis": "H2 causally validated feature probes",
+  "n_boards": 1024,
+  "alpha_scale": 1.0,
+  "features": [
+    "empty_count",
+    "max_tile_position",
+    "merge_axis_vertical",
+    "merge_axis_horizontal",
+    "row_monotonicity",
+    "col_monotonicity"
+  ],
+  "records": [
+    {
+      "feature": "empty_count",
+      "layer": 0,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.9984801800828615,
+      "test_score": 0.9983244165636131,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -6.183897669427097,
+        "effect_ci95": [
+          -6.687891667312942,
+          -5.682227285532281
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "empty_count",
+      "layer": 1,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.9983776643004362,
+      "test_score": 0.9976992607233857,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -5.330809041857719,
+        "effect_ci95": [
+          -5.415635242313146,
+          -5.242819779179991
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "empty_count",
+      "layer": 2,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.9982747894572173,
+      "test_score": 0.9970565123406482,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -2.0559326969087124,
+        "effect_ci95": [
+          -2.100867008138448,
+          -2.010353574436158
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "empty_count",
+      "layer": 3,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.9983305141072878,
+      "test_score": 0.9970016111831373,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -49.52012488618493,
+        "effect_ci95": [
+          -49.64733264129609,
+          -49.388716160412876
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 0,
+      "task": "multiclass",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.8521617852161785,
+      "test_score": 0.762214983713355,
+      "baseline_score": 0.44625407166123776,
+      "causal": {
+        "effect": -1.8310503363609314,
+        "effect_ci95": [
+          -2.3931234173476694,
+          -1.2282969687134029
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 1,
+      "task": "multiclass",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6596931659693166,
+      "test_score": 0.6384364820846905,
+      "baseline_score": 0.44625407166123776,
+      "causal": {
+        "effect": -21.9266194999218,
+        "effect_ci95": [
+          -22.919430178310723,
+          -20.891955227963628
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 2,
+      "task": "multiclass",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.1701534170153417,
+      "test_score": 0.16612377850162866,
+      "baseline_score": 0.44625407166123776,
+      "causal": {
+        "effect": 24.275704719126225,
+        "effect_ci95": [
+          23.701834045723082,
+          24.887599971517922
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 3,
+      "task": "multiclass",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5271966527196653,
+      "test_score": 0.4820846905537459,
+      "baseline_score": 0.44625407166123776,
+      "causal": {
+        "effect": 101.5180701315403,
+        "effect_ci95": [
+          101.18596113398671,
+          101.86788419242949
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 0,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6861924686192469,
+      "test_score": 0.6482084690553745,
+      "baseline_score": 0.5635179153094463,
+      "causal": {
+        "effect": 51.07242839410901,
+        "effect_ci95": [
+          49.33928072340787,
+          52.92839307477698
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the vertical axis should favour the vertical actions, and it has to favour both of them: up and down are separate decisions fed by the one fact that a vertical pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 1,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5411436541143654,
+      "test_score": 0.501628664495114,
+      "baseline_score": 0.5635179153094463,
+      "causal": {
+        "effect": 48.900853773579,
+        "effect_ci95": [
+          48.52219391828403,
+          49.27401812747121
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the vertical axis should favour the vertical actions, and it has to favour both of them: up and down are separate decisions fed by the one fact that a vertical pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 2,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.47419804741980476,
+      "test_score": 0.4495114006514658,
+      "baseline_score": 0.5635179153094463,
+      "causal": {
+        "effect": 22.32492433860898,
+        "effect_ci95": [
+          22.239663633704186,
+          22.400787164550273
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the vertical axis should favour the vertical actions, and it has to favour both of them: up and down are separate decisions fed by the one fact that a vertical pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 3,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.48675034867503486,
+      "test_score": 0.46905537459283386,
+      "baseline_score": 0.5635179153094463,
+      "causal": {
+        "effect": 15.707486737519503,
+        "effect_ci95": [
+          15.66353223323822,
+          15.742468456178903
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the vertical axis should favour the vertical actions, and it has to favour both of them: up and down are separate decisions fed by the one fact that a vertical pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 0,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.7615062761506276,
+      "test_score": 0.6905537459283387,
+      "baseline_score": 0.4560260586319218,
+      "causal": {
+        "effect": 43.01314403116703,
+        "effect_ci95": [
+          40.016116419434546,
+          46.202470797300336
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the horizontal axis should favour the horizontal actions, and it has to favour both of them: left and right are separate decisions fed by the one fact that a horizontal pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 1,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6220362622036262,
+      "test_score": 0.6254071661237784,
+      "baseline_score": 0.4560260586319218,
+      "causal": {
+        "effect": 6.81614881940186,
+        "effect_ci95": [
+          6.764209118485451,
+          6.8677663509733975
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the horizontal axis should favour the horizontal actions, and it has to favour both of them: left and right are separate decisions fed by the one fact that a horizontal pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 2,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6680613668061367,
+      "test_score": 0.6482084690553745,
+      "baseline_score": 0.4560260586319218,
+      "causal": {
+        "effect": 34.50289509817958,
+        "effect_ci95": [
+          34.380000134557484,
+          34.62267282754183
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the horizontal axis should favour the horizontal actions, and it has to favour both of them: left and right are separate decisions fed by the one fact that a horizontal pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 3,
+      "task": "binary",
+      "metric": "accuracy",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5620641562064156,
+      "test_score": 0.6188925081433225,
+      "baseline_score": 0.4560260586319218,
+      "causal": {
+        "effect": 19.854294642806053,
+        "effect_ci95": [
+          19.779325193166734,
+          19.92190715186298
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": true,
+        "hypothesis": "A merge available on the horizontal axis should favour the horizontal actions, and it has to favour both of them: left and right are separate decisions fed by the one fact that a horizontal pair can merge."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 0,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.4965640387834228,
+      "test_score": 0.42847044225806397,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -35.98840649612248,
+        "effect_ci95": [
+          -37.01693115136586,
+          -34.86839650897309
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 1,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5437558759681715,
+      "test_score": 0.38082857853616636,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -5.646108950488269,
+        "effect_ci95": [
+          -5.729319391935133,
+          -5.559875719342381
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 2,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5403782262514161,
+      "test_score": 0.3696466513316814,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": 6.399447053670883,
+        "effect_ci95": [
+          6.319760002940893,
+          6.4763801578432325
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 3,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.5475696828048132,
+      "test_score": 0.34558819040933186,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -61.085923835635185,
+        "effect_ci95": [
+          -61.21034052744508,
+          -60.95773534849286
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 0,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6532712829540757,
+      "test_score": 0.5743985316611897,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -68.86387223750353,
+        "effect_ci95": [
+          -70.94500637240708,
+          -66.92728119902313
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 21.47511863708496,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 1,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6807323345632209,
+      "test_score": 0.5892043006920051,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -17.83602173998952,
+        "effect_ci95": [
+          -17.92122949315235,
+          -17.752447921037675
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 93.28247833251953,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 2,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6768654263887461,
+      "test_score": 0.5790951866576142,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": -16.41348460689187,
+        "effect_ci95": [
+          -16.474391727428884,
+          -16.354081056267024
+        ],
+        "validated": true,
+        "direction_as_predicted": false,
+        "alpha": 118.02142333984375,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 3,
+      "task": "regression",
+      "metric": "r2",
+      "pooled": true,
+      "n_train": 717,
+      "n_test": 307,
+      "train_score": 0.6786913930626745,
+      "test_score": 0.5722364893984546,
+      "baseline_score": 0.0,
+      "causal": {
+        "effect": 6.865671046078205,
+        "effect_ci95": [
+          6.856745514087379,
+          6.87463379893452
+        ],
+        "validated": true,
+        "direction_as_predicted": true,
+        "alpha": 152.3717498779297,
+        "readout": "value",
+        "readout_fell_back_to_value": false,
+        "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+      },
+      "causal_secondary": []
+    }
+  ],
+  "validated": [
+    {
+      "feature": "max_tile_position",
+      "layer": 2,
+      "test_score": 0.16612377850162866,
+      "effect": 24.275704719126225,
+      "effect_ci95": [
+        23.701834045723082,
+        24.887599971517922
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 3,
+      "test_score": 0.4820846905537459,
+      "effect": 101.5180701315403,
+      "effect_ci95": [
+        101.18596113398671,
+        101.86788419242949
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 0,
+      "test_score": 0.6482084690553745,
+      "effect": 51.07242839410901,
+      "effect_ci95": [
+        49.33928072340787,
+        52.92839307477698
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 1,
+      "test_score": 0.501628664495114,
+      "effect": 48.900853773579,
+      "effect_ci95": [
+        48.52219391828403,
+        49.27401812747121
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 2,
+      "test_score": 0.4495114006514658,
+      "effect": 22.32492433860898,
+      "effect_ci95": [
+        22.239663633704186,
+        22.400787164550273
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_vertical",
+      "layer": 3,
+      "test_score": 0.46905537459283386,
+      "effect": 15.707486737519503,
+      "effect_ci95": [
+        15.66353223323822,
+        15.742468456178903
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 0,
+      "test_score": 0.6905537459283387,
+      "effect": 43.01314403116703,
+      "effect_ci95": [
+        40.016116419434546,
+        46.202470797300336
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 1,
+      "test_score": 0.6254071661237784,
+      "effect": 6.81614881940186,
+      "effect_ci95": [
+        6.764209118485451,
+        6.8677663509733975
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 2,
+      "test_score": 0.6482084690553745,
+      "effect": 34.50289509817958,
+      "effect_ci95": [
+        34.380000134557484,
+        34.62267282754183
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "merge_axis_horizontal",
+      "layer": 3,
+      "test_score": 0.6188925081433225,
+      "effect": 19.854294642806053,
+      "effect_ci95": [
+        19.779325193166734,
+        19.92190715186298
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 2,
+      "test_score": 0.3696466513316814,
+      "effect": 6.399447053670883,
+      "effect_ci95": [
+        6.319760002940893,
+        6.4763801578432325
+      ],
+      "readout": "value"
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 3,
+      "test_score": 0.5722364893984546,
+      "effect": 6.865671046078205,
+      "effect_ci95": [
+        6.856745514087379,
+        6.87463379893452
+      ],
+      "readout": "value"
+    }
+  ],
+  "negative_results": [
+    {
+      "feature": "empty_count",
+      "layer": 0,
+      "test_score": 0.9983244165636131,
+      "baseline_score": 0.0,
+      "effect": -6.183897669427097,
+      "effect_ci95": [
+        -6.687891667312942,
+        -5.682227285532281
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+    },
+    {
+      "feature": "empty_count",
+      "layer": 1,
+      "test_score": 0.9976992607233857,
+      "baseline_score": 0.0,
+      "effect": -5.330809041857719,
+      "effect_ci95": [
+        -5.415635242313146,
+        -5.242819779179991
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+    },
+    {
+      "feature": "empty_count",
+      "layer": 2,
+      "test_score": 0.9970565123406482,
+      "baseline_score": 0.0,
+      "effect": -2.0559326969087124,
+      "effect_ci95": [
+        -2.100867008138448,
+        -2.010353574436158
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+    },
+    {
+      "feature": "empty_count",
+      "layer": 3,
+      "test_score": 0.9970016111831373,
+      "baseline_score": 0.0,
+      "effect": -49.52012488618493,
+      "effect_ci95": [
+        -49.64733264129609,
+        -49.388716160412876
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More empty cells means more room and less danger, so the value should rise."
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 0,
+      "test_score": 0.762214983713355,
+      "baseline_score": 0.44625407166123776,
+      "effect": -1.8310503363609314,
+      "effect_ci95": [
+        -2.3931234173476694,
+        -1.2282969687134029
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+    },
+    {
+      "feature": "max_tile_position",
+      "layer": 1,
+      "test_score": 0.6384364820846905,
+      "baseline_score": 0.44625407166123776,
+      "effect": -21.9266194999218,
+      "effect_ci95": [
+        -22.919430178310723,
+        -20.891955227963628
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "Pushing the max tile toward a corner should raise the value, the standard 2048 shape that keeps the big tile out of the way."
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 0,
+      "test_score": 0.42847044225806397,
+      "baseline_score": 0.0,
+      "effect": -35.98840649612248,
+      "effect_ci95": [
+        -37.01693115136586,
+        -34.86839650897309
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 1,
+      "test_score": 0.38082857853616636,
+      "baseline_score": 0.0,
+      "effect": -5.646108950488269,
+      "effect_ci95": [
+        -5.729319391935133,
+        -5.559875719342381
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+    },
+    {
+      "feature": "row_monotonicity",
+      "layer": 3,
+      "test_score": 0.34558819040933186,
+      "baseline_score": 0.0,
+      "effect": -61.085923835635185,
+      "effect_ci95": [
+        -61.21034052744508,
+        -60.95773534849286
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered rows is a better shaped board, so the value should rise."
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 0,
+      "test_score": 0.5743985316611897,
+      "baseline_score": 0.0,
+      "effect": -68.86387223750353,
+      "effect_ci95": [
+        -70.94500637240708,
+        -66.92728119902313
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 1,
+      "test_score": 0.5892043006920051,
+      "baseline_score": 0.0,
+      "effect": -17.83602173998952,
+      "effect_ci95": [
+        -17.92122949315235,
+        -17.752447921037675
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+    },
+    {
+      "feature": "col_monotonicity",
+      "layer": 2,
+      "test_score": 0.5790951866576142,
+      "baseline_score": 0.0,
+      "effect": -16.41348460689187,
+      "effect_ci95": [
+        -16.474391727428884,
+        -16.354081056267024
+      ],
+      "validated": true,
+      "direction_as_predicted": false,
+      "hypothesis": "More ordered columns is a better shaped board, so the value should rise."
+    }
+  ],
+  "n_validated": 12,
+  "n_probes": 24,
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)",
+    "n_checkpoints": 19
+  },
+  "quick": false
+}

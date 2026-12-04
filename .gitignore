@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Training artifacts (checkpoints are not in git)
+checkpoints/
+*.pt
+*.ckpt
+*.npz
+
+# Large intermediate results kept out of git; small JSON summaries are committed
+results/**/raw_games/
+
+# OS
+.DS_Store

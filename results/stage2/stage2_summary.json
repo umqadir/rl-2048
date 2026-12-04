@@ -1,0 +1,97 @@
+{
+  "quick": false,
+  "stage": 2,
+  "post_registration": true,
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "stage 1 winner: highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)"
+  },
+  "seeds": [
+    3000,
+    3199
+  ],
+  "n_games": 200,
+  "sizes": {
+    "analysis_boards": 1024,
+    "patch_boards": 128,
+    "suite_games": 64,
+    "workers": 3
+  },
+  "significant_heads": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "controls": {
+    "pattern_reconstruction_max_abs_error": 1.6689300537109375e-06,
+    "path_completeness_passed": true,
+    "value_lens_final_row_max_abs_difference": 0.0
+  },
+  "wall_seconds": 3752.556976042,
+  "outputs": {
+    "s1_attention_patterns": "results/stage2/s1_attention_patterns.json",
+    "s2_path_patching": "results/stage2/s2_path_patching.json",
+    "s3_value_lens": "results/stage2/s3_value_lens.json",
+    "s4_depth_geometry": "results/stage2/s4_depth_geometry.json",
+    "s4_symmetry_recovery": "results/stage2/s4_symmetry_recovery.json",
+    "behaviour": "results/stage2/behaviour.json",
+    "summary": "results/stage2/stage2_summary.json"
+  },
+  "figures": {
+    "attention_patterns": "results/figures/stage2/s2_attention_patterns.png",
+    "attention_key_mass": "results/figures/stage2/s2_attention_key_mass.png",
+    "path_shares": "results/figures/stage2/s2_path_patching.png",
+    "propagation": "results/figures/stage2/s2_depth_geometry.png",
+    "pattern_interventions": "results/figures/stage2/s2_pattern_interventions.png",
+    "sublayer_ablations": "results/figures/stage2/s2_sublayer_ablations.png",
+    "path_play": "results/figures/stage2/s2_path_play.png",
+    "value_lens": "results/figures/stage2/s2_value_lens.png"
+  },
+  "written": [
+    "results/stage2/s1_attention_patterns.json",
+    "results/stage2/s2_path_patching.json",
+    "results/stage2/s3_value_lens.json",
+    "results/stage2/s4_depth_geometry.json",
+    "results/stage2/s4_symmetry_recovery.json",
+    "results/stage2/behaviour.json",
+    "results/stage2/stage2_summary.json",
+    "results/figures/stage2/s2_attention_patterns.png",
+    "results/figures/stage2/s2_attention_key_mass.png",
+    "results/figures/stage2/s2_path_patching.png",
+    "results/figures/stage2/s2_depth_geometry.png",
+    "results/figures/stage2/s2_pattern_interventions.png",
+    "results/figures/stage2/s2_sublayer_ablations.png",
+    "results/figures/stage2/s2_path_play.png",
+    "results/figures/stage2/s2_value_lens.png"
+  ]
+}

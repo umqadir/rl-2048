@@ -1,0 +1,718 @@
+{
+  "hypothesis": "H4 head ablations grounded in play",
+  "seeds": [
+    2000,
+    2199
+  ],
+  "n_games": 200,
+  "is_preregistered_seed_set": true,
+  "reference_boards": 512,
+  "unablated": {
+    "n_games": 200,
+    "mean_score": 38804.8,
+    "mean_score_ci95": [
+      36415.127,
+      41263.0805
+    ],
+    "median_score": 36086.0,
+    "iqr_score": [
+      27880.0,
+      51414.0
+    ],
+    "max_tile_histogram": {
+      "32": 1,
+      "128": 1,
+      "256": 1,
+      "512": 6,
+      "1024": 20,
+      "2048": 111,
+      "4096": 60
+    },
+    "p_reach_1024": 0.955,
+    "p_reach_1024_ci95": [
+      0.9167032959981803,
+      0.976147456998507
+    ],
+    "p_reach_2048": 0.855,
+    "p_reach_2048_ci95": [
+      0.7995133246921847,
+      0.8971064935799559
+    ],
+    "moves_mean": 1904.055,
+    "moves_median": 1864.0,
+    "moves_max": 3457
+  },
+  "records": [
+    {
+      "heads": [
+        [
+          0,
+          0
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 6432.18,
+      "mean_score_ci95": [
+        5726.3255,
+        7137.469
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 32372.62,
+      "score_drop_ci95": [
+        29783.6395,
+        34988.21799999999
+      ],
+      "significant": true,
+      "p_reach_1024": 0.25,
+      "p_reach_2048": 0.025,
+      "moves_mean": 420.51,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 9677.06,
+      "mean_score_ci95": [
+        9059.4655,
+        10288.842
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 29127.74,
+      "score_drop_ci95": [
+        26670.1475,
+        31676.761499999997
+      ],
+      "significant": true,
+      "p_reach_1024": 0.325,
+      "p_reach_2048": 0.025,
+      "moves_mean": 608.75,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          2
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 10061.68,
+      "mean_score_ci95": [
+        9098.9055,
+        11011.84
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 28743.12,
+      "score_drop_ci95": [
+        26239.8945,
+        31265.1825
+      ],
+      "significant": true,
+      "p_reach_1024": 0.405,
+      "p_reach_2048": 0.04,
+      "moves_mean": 622.94,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 5064.42,
+      "mean_score_ci95": [
+        4694.374,
+        5453.906
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 33740.38,
+      "score_drop_ci95": [
+        31316.765499999998,
+        36241.219000000005
+      ],
+      "significant": true,
+      "p_reach_1024": 0.065,
+      "p_reach_2048": 0.0,
+      "moves_mean": 367.045,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          0
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 30693.46,
+      "mean_score_ci95": [
+        28609.855499999998,
+        32745.930999999997
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 8111.34,
+      "score_drop_ci95": [
+        5102.273999999999,
+        11206.561999999998
+      ],
+      "significant": true,
+      "p_reach_1024": 0.93,
+      "p_reach_2048": 0.7,
+      "moves_mean": 1561.29,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          1
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 25153.44,
+      "mean_score_ci95": [
+        23261.6295,
+        27035.413
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 13651.36,
+      "score_drop_ci95": [
+        10748.157000000001,
+        16639.120499999997
+      ],
+      "significant": true,
+      "p_reach_1024": 0.845,
+      "p_reach_2048": 0.6,
+      "moves_mean": 1307.88,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          2
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 17824.46,
+      "mean_score_ci95": [
+        16413.974,
+        19281.548
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 20980.34,
+      "score_drop_ci95": [
+        18267.5945,
+        23782.978499999997
+      ],
+      "significant": true,
+      "p_reach_1024": 0.775,
+      "p_reach_2048": 0.28,
+      "moves_mean": 989.2,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 38683.96,
+      "mean_score_ci95": [
+        36430.992,
+        40935.842
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 120.84,
+      "score_drop_ci95": [
+        -3034.7675,
+        3344.8564999999994
+      ],
+      "significant": false,
+      "p_reach_1024": 0.965,
+      "p_reach_2048": 0.875,
+      "moves_mean": 1898.745,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          2,
+          0
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 38074.72,
+      "mean_score_ci95": [
+        35657.590000000004,
+        40480.71
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 730.08,
+      "score_drop_ci95": [
+        -3028.1614999999997,
+        4475.6085
+      ],
+      "significant": false,
+      "p_reach_1024": 0.955,
+      "p_reach_2048": 0.845,
+      "moves_mean": 1870.495,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          2,
+          1
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 38613.42,
+      "mean_score_ci95": [
+        36254.7585,
+        41036.901
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 191.38,
+      "score_drop_ci95": [
+        -3213.086,
+        3639.9255
+      ],
+      "significant": false,
+      "p_reach_1024": 0.945,
+      "p_reach_2048": 0.835,
+      "moves_mean": 1893.395,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          2,
+          2
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 39056.74,
+      "mean_score_ci95": [
+        36709.672,
+        41478.879
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -251.94,
+      "score_drop_ci95": [
+        -3603.001,
+        3024.882999999993
+      ],
+      "significant": false,
+      "p_reach_1024": 0.955,
+      "p_reach_2048": 0.865,
+      "moves_mean": 1910.34,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          2,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 39342.16,
+      "mean_score_ci95": [
+        37043.5445,
+        41633.9185
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -537.36,
+      "score_drop_ci95": [
+        -3738.7135,
+        2626.842
+      ],
+      "significant": false,
+      "p_reach_1024": 0.97,
+      "p_reach_2048": 0.875,
+      "moves_mean": 1925.3,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          3,
+          0
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 40615.26,
+      "mean_score_ci95": [
+        38204.016,
+        43000.347499999996
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -1810.46,
+      "score_drop_ci95": [
+        -5367.6065,
+        1741.1944999999996
+      ],
+      "significant": false,
+      "p_reach_1024": 0.975,
+      "p_reach_2048": 0.87,
+      "moves_mean": 1982.435,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          3,
+          1
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 37777.28,
+      "mean_score_ci95": [
+        35366.9075,
+        40205.787
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 1027.52,
+      "score_drop_ci95": [
+        -2556.8989999999994,
+        4634.735
+      ],
+      "significant": false,
+      "p_reach_1024": 0.925,
+      "p_reach_2048": 0.825,
+      "moves_mean": 1859.645,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          3,
+          2
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 40028.64,
+      "mean_score_ci95": [
+        37847.8195,
+        42245.733
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -1223.84,
+      "score_drop_ci95": [
+        -4441.062,
+        1963.6779999999983
+      ],
+      "significant": false,
+      "p_reach_1024": 0.975,
+      "p_reach_2048": 0.91,
+      "moves_mean": 1961.135,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          3,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 39022.5,
+      "mean_score_ci95": [
+        36961.5305,
+        41143.1575
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -217.7,
+      "score_drop_ci95": [
+        -3246.2975,
+        2830.4305
+      ],
+      "significant": false,
+      "p_reach_1024": 0.97,
+      "p_reach_2048": 0.895,
+      "moves_mean": 1919.95,
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 2816.5,
+      "mean_score_ci95": [
+        2631.9395,
+        3013.4445
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 35988.3,
+      "score_drop_ci95": [
+        33617.1255,
+        38429.3105
+      ],
+      "significant": true,
+      "p_reach_1024": 0.0,
+      "p_reach_2048": 0.0,
+      "moves_mean": 239.145,
+      "source": "H4 top 3 individually significant heads"
+    },
+    {
+      "heads": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 39471.16,
+      "mean_score_ci95": [
+        37359.0785,
+        41548.665
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": -666.36,
+      "score_drop_ci95": [
+        -3923.4120000000003,
+        2601.37
+      ],
+      "significant": false,
+      "p_reach_1024": 0.99,
+      "p_reach_2048": 0.9,
+      "moves_mean": 1941.0,
+      "source": "every head of layer 3, the layer H1 implicates"
+    },
+    {
+      "heads": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "n_games": 200,
+      "mean_score": 3600.36,
+      "mean_score_ci95": [
+        3389.0795,
+        3816.1025
+      ],
+      "unablated_mean_score": 38804.8,
+      "score_drop": 35204.44,
+      "score_drop_ci95": [
+        32826.0315,
+        37647.134999999995
+      ],
+      "significant": true,
+      "p_reach_1024": 0.005,
+      "p_reach_2048": 0.0,
+      "moves_mean": 280.93,
+      "source": "every head of layer 1, the layer H3 implicates"
+    }
+  ],
+  "n_significant": 9,
+  "significant": [
+    {
+      "heads": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "score_drop": 35988.3,
+      "score_drop_ci95": [
+        33617.1255,
+        38429.3105
+      ],
+      "source": "H4 top 3 individually significant heads"
+    },
+    {
+      "heads": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "score_drop": 35204.44,
+      "score_drop_ci95": [
+        32826.0315,
+        37647.134999999995
+      ],
+      "source": "every head of layer 1, the layer H3 implicates"
+    },
+    {
+      "heads": [
+        [
+          0,
+          3
+        ]
+      ],
+      "score_drop": 33740.38,
+      "score_drop_ci95": [
+        31316.765499999998,
+        36241.219000000005
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          0
+        ]
+      ],
+      "score_drop": 32372.62,
+      "score_drop_ci95": [
+        29783.6395,
+        34988.21799999999
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          1
+        ]
+      ],
+      "score_drop": 29127.74,
+      "score_drop_ci95": [
+        26670.1475,
+        31676.761499999997
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          0,
+          2
+        ]
+      ],
+      "score_drop": 28743.12,
+      "score_drop_ci95": [
+        26239.8945,
+        31265.1825
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          2
+        ]
+      ],
+      "score_drop": 20980.34,
+      "score_drop_ci95": [
+        18267.5945,
+        23782.978499999997
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          1
+        ]
+      ],
+      "score_drop": 13651.36,
+      "score_drop_ci95": [
+        10748.157000000001,
+        16639.120499999997
+      ],
+      "source": "individual head sweep"
+    },
+    {
+      "heads": [
+        [
+          1,
+          0
+        ]
+      ],
+      "score_drop": 8111.34,
+      "score_drop_ci95": [
+        5102.273999999999,
+        11206.561999999998
+      ],
+      "source": "individual head sweep"
+    }
+  ],
+  "layers_implicated_by_h1_h3": {
+    "H1": 3,
+    "H3": 1
+  },
+  "run": {
+    "algo": "td",
+    "seed": 1,
+    "checkpoint": "td_seed1/ckpt_000050000384.pt",
+    "env_steps": 50000384,
+    "selection": "highest mean eval score (39550.5) of 6 run(s) in results/agents_eval.json",
+    "device": "mps",
+    "decision_readout": "greedy one-ply afterstate value (TD)",
+    "n_checkpoints": 19
+  },
+  "quick": false
+}
